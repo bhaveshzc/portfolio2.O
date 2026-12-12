@@ -8,10 +8,8 @@ import "./Pages.css";
 
 import oceanFood from "../assets/PROJECTS SS/OCEAN FOOD.png";
 import grilli from "../assets/PROJECTS SS/GRILLI.png";
-import studio from "../assets/PROJECTS SS/STUDIO.png";
-import amwaj from "../assets/PROJECTS SS/AMWAJ.png";
 import valueStation from "../assets/PROJECTS SS/valuestation.png";
-import flatFactory from "../assets/PROJECTS SS/flatfactory.png";
+import bwbCans from "../assets/PROJECTS SS/bwbdemocans.png";
 
 const PROJECTS = [
   {
@@ -20,7 +18,7 @@ const PROJECTS = [
     title: "Ocean Food",
     subtitle: "Premium Seafood Platform & Direct Ordering Experience",
     link: "https://oceanfood.vercel.app/",
-    github: "https://github.com/bhaveshzc/Ocean-Food",
+    github: "https://github.com/bhaveshzc",
   },
   {
     src: grilli,
@@ -28,23 +26,7 @@ const PROJECTS = [
     title: "Grilli Restaurant",
     subtitle: "Luxury Dining UI & Interactive Table Reservation Portal",
     link: "https://grill-restaurant-mu.vercel.app/",
-    github: "https://github.com/bhaveshzc/Grill-Restaurant",
-  },
-  {
-    src: studio,
-    alt: "Biztxcle Studio Project",
-    title: "Biztxcle Studio",
-    subtitle: "Creative Digital Agency & 3D Interactive Showcase",
-    link: "https://biztxcle-studio.vercel.app/",
-    github: "https://github.com/bhaveshzc/biztxcle-studio",
-  },
-  {
-    src: amwaj,
-    alt: "Amwaj Development Project",
-    title: "Amwaj Development",
-    subtitle: "Corporate Real Estate Architecture & Living Spaces",
-    link: "https://amwaj-development.com/",
-    github: "https://github.com/bhaveshzc/amwaj-development",
+    github: "https://github.com/bhaveshzc",
   },
   {
     src: valueStation,
@@ -52,15 +34,15 @@ const PROJECTS = [
     title: "Value Station",
     subtitle: "Curated Daily Essentials & Modern E-Commerce Storefront",
     link: "https://valuestation.xo.je/?i=1",
-    github: "https://github.com/bhaveshzc/valuestation",
+    github: "https://github.com/bhaveshzc",
   },
   {
-    src: flatFactory,
-    alt: "The Flat Factory Project",
-    title: "The Flat Factory",
-    subtitle: "Modern Urban Living Discovery & Property Management Suite",
-    link: "https://theflatfactory.gt.tc/?i=1",
-    github: "https://github.com/bhaveshzc/theflatfactory",
+    src: bwbCans,
+    alt: "BwB Beverage Cans Project",
+    title: "BwB Beverage Cans",
+    subtitle: "3D Interactive Soft Drink Can Ad & Scroll-Driven Brand Showcase",
+    link: "https://bwbdemocans.vercel.app/",
+    github: "https://github.com/bhaveshzc",
   },
 ];
 
