@@ -165,7 +165,7 @@ body {
 @font-face {
   font-family: "Palmore";
   src: url("./assets/fonts/PALMORE-Font/PALMORE-Font/WOFF2/Palmore.woff2") format("woff2"),
-       url("./assets/fonts/PALMORE-Font/PALMORE-Font/TTF/Palmore.ttf") format("truetype");
+       url("./assets/fonts/PALMORE-Font/PALMORE-Font/TTF/Palmore Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;

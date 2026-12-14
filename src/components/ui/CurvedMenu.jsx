@@ -170,7 +170,7 @@ const CurvedNavbar = ({ setIsActive, navItems, footer }) => {
 export default function CurvedMenu({ navItems = defaultNavItems, footer = <CustomFooter /> }) {
   const [isActive, setIsActive] = useState(false);
   const location = useLocation();
-  const isDarkPage = location.pathname !== "/";
+  const isWhitePage = location.pathname === "/services";
 
   // Prevent scroll when menu is open
   useEffect(() => {
@@ -179,6 +179,9 @@ export default function CurvedMenu({ navItems = defaultNavItems, footer = <Custo
     } else {
       document.body.style.overflow = "unset";
     }
+    return () => {
+      document.body.style.overflow = "unset";
+    };
   }, [isActive]);
 
   const handleClick = () => {
@@ -187,14 +190,22 @@ export default function CurvedMenu({ navItems = defaultNavItems, footer = <Custo
 
   const iconColor = isActive
     ? "text-white"
-    : (isDarkPage ? "text-[#e00101]" : "text-black");
+    : (isWhitePage ? "text-[#e00101]" : "text-white");
+
+  const buttonBackdrop = isActive
+    ? "bg-transparent"
+    : (isWhitePage
+        ? "bg-[#FAF9F7]/85 border border-black/10 shadow-sm backdrop-blur-md"
+        : "bg-black/45 border border-white/15 shadow-sm backdrop-blur-md");
 
   return (
     <>
       <div className="relative">
-        <div
+        <button
+          type="button"
+          aria-label={isActive ? "Close navigation menu" : "Open navigation menu"}
           onClick={handleClick}
-          className="fixed right-4 top-5 md:right-8 md:top-8 z-[110] p-2 flex items-center justify-center cursor-pointer transition-colors"
+          className={`fixed right-4 top-3.5 md:right-8 md:top-8 z-[110] p-2.5 rounded-full flex items-center justify-center cursor-pointer transition-all ${buttonBackdrop}`}
         >
           <svg
             strokeWidth="2"
@@ -211,7 +222,7 @@ export default function CurvedMenu({ navItems = defaultNavItems, footer = <Custo
             />
             <path d="M7 16 27 16" />
           </svg>
-        </div>
+        </button>
       </div>
 
       <AnimatePresence mode="wait">

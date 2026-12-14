@@ -87,7 +87,7 @@
   color: #e00101 !important;
 }
 
-.what-i-do__intro {
+.services-page-container .what-i-do__intro {
   font-family: 'Inter', -apple-system, sans-serif;
   font-size: 15px;
   line-height: 1.6;
@@ -158,11 +158,11 @@
   width: 100% !important;
 }
 
-.what-i-do__card-desc {
+.services-page-container .what-i-do__card-desc {
   font-family: 'Inter', -apple-system, sans-serif;
   font-size: 13.5px;
   font-weight: 400;
-  color: #666666;
+  color: #666666 !important;
   line-height: 1.5; /* Slightly tighter line-height */
   margin: 0 0 16px; /* Reduced margin */
   flex-grow: 1;

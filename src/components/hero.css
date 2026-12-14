@@ -320,7 +320,7 @@
 
   .hero-image-layer img {
     max-height: 45dvh;
-    max-width: 1000vw;
+    max-width: 100vw;
     margin-bottom: 0;
     transform: translateX(0);
   }
